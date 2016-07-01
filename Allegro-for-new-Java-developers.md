@@ -37,6 +37,16 @@ Try out the example project in other Linux
 1. Download the jalleg repository. You can clone with git or download a zip from https://github.com/gillius/jalleg, just click the "clone or download button"
 1. In the jalleg folder, run `./gradlew run`
 
+Try out the example project in OSX
+----------------------------------
+
+Jalleg has not been tested in OSX yet. However, it probably works this way:
+
+1. [Install Allegro via homebrew](https://wiki.allegro.cc/index.php?title=Installing_with_homebrew)
+1. Ensure that Java JDK 7 or higher is installed
+1. Download the jalleg repository. You can clone with git or download a zip from https://github.com/gillius/jalleg, just click the "clone or download button"
+1. In the jalleg folder, run `./gradlew run`
+
 Develop with an IDE
 -------------------
 
