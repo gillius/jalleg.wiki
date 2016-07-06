@@ -12,3 +12,7 @@ You can also [compile Allegro from source](https://wiki.allegro.cc/index.php?tit
 When JNA tries to find a library, it follows the process described [here](http://java-native-access.github.io/jna/4.2.1/com/sun/jna/NativeLibrary.html). In short, it tries to load the unpacked library first from `jna.library.path`, then from normal OS paths, then will look in JARs.
 
 If you have an Allegro "monolith" library, you can set Java property or environment variable `AL_NAME` to point to it, and jalleg will attempt to load it first.
+
+## JNA Native Loading
+
+If you see `Exception in thread "main" java.lang.UnsatisfiedLinkError: Can't obtain updateLastError method for class com.sun.jna.Native`, this may be related to [JNA issue 281](https://github.com/java-native-access/jna/issues/281), the solution being to add `-Djna.nosys=true`.
