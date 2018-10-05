@@ -22,7 +22,7 @@ The directions below are for Ubuntu systems. The commands are to be run from the
   1. `sudo add-apt-repository ppa:allegro/5.2`
   1. `sudo apt-get update`
   1. `sudo apt-get install liballegro5-dev`
-1. Installation of Java: `sudo apt-get openjdk-8-jdk`
+1. Installation of Java: `sudo apt-get install openjdk-8-jdk`
 1. If you do not already have git, run `sudo apt-get install git`
 1. Set up a development directory, `mkdir -p ~/dev; cd ~/dev`
 1. Check out jalleg: `git clone https://github.com/gillius/jalleg.git`
